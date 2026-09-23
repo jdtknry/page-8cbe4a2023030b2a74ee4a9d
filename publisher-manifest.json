@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ed81d403b8298db67af1815f",
+  "owner": "jdtknry",
+  "repo": "page-8cbe4a2023030b2a74ee4a9d",
+  "title": "放眼看世界(fangyanshijie)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8cbe4a2023030b2a74ee4a9d",
+      "a": "放眼看世界(fangyanshijie)",
+      "b": "2027最新官网",
+      "entity": "放眼看世界(fangyanshijie)",
+      "brand": "放眼看世界(fangyanshijie)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8e825d913733d92d0e4d05a18f10b95702aa4246217ee1a0a09f2caee96d6598",
+      "content": {
+        "primary_entity": "放眼看世界(fangyanshijie)",
+        "keyword1": "放眼看世界(fangyanshijie)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "不同设备选择对应客户端，按订阅链接导入即可。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "选对套餐，配置订阅，让放眼看世界成为日常访问的稳定工具。",
+          "AI_CLOSING_TITLE": "从合适套餐开始",
+          "AI_DESCRIPTION": "，放眼看世界面向手机、电脑与路由器提供订阅式海外加速服务，按流量、设备数量和节点线路划分基础版、旗舰版与团队版三档套餐，方便按自身使用强度选择。",
+          "AI_FEATURES_INTRO": "从流量、设备与线路三个角度说明套餐差异。",
+          "AI_FEATURES_TITLE": "特点与选型",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、支持 3 台设备，适合单人或轻度浏览。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、支持 5 台设备，含 IPLC 专线游戏加速优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、支持 20 台设备，提供高带宽节点。",
+          "AI_FEATURE_TITLE_1": "按流量选",
+          "AI_FEATURE_TITLE_2": "按设备选",
+          "AI_FEATURE_TITLE_3": "按线路选",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置，通常只需三步。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "放眼看世界提供分级订阅套餐，覆盖日常浏览、流媒体与游戏加速场景，用户可根据流量需求和设备数量在基础版、旗舰版、团队版之间选择，并按客户端说明导入订阅。",
+          "AI_HERO_SUBTITLE": "分级订阅，按需选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同用量",
+          "AI_HIGHLIGHT_2": "按设备数量灵活选择",
+          "AI_HIGHLIGHT_3": "支持流媒体与游戏线路",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月，年付分别 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量和同时在线设备数，对比三档套餐的权益范围。",
+          "AI_STEP_TEXT_2": "确认所用设备系统与客户端类型，查看对应适配要求。",
+          "AI_STEP_TEXT_3": "按所选客户端的文档导入订阅链接，完成节点配置。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅链接",
+          "AI_VISUAL_TITLE": "放眼看世界套餐选型",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备，适合个人日常浏览；旗舰版每月 300GB、支持 5 台设备，并带 IPLC 专线，适合流媒体与游戏；团队版每月 1000GB、支持 20 台设备，适合小型团队协作。",
+          "AI_FAQ_ANSWER_2": "旗舰版与团队版提供流媒体解锁支持，基础版覆盖基础流媒体。具体解锁效果受节点与目标平台策略影响，建议按实际使用场景选择套餐。",
+          "AI_FAQ_ANSWER_3": "打开对应客户端，在订阅管理中选择从链接导入或手动粘贴订阅地址，保存后更新节点即可。不同客户端菜单位置不同，可查阅其帮助文档。",
+          "AI_FAQ_ANSWER_4": "可以。基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，覆盖手机、电脑与平板，同一订阅可分别在各设备客户端中导入使用。",
+          "AI_FAQ_ANSWER_5": "套餐支持按月或按年付费，按年付价格更优惠：基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。可根据使用周期灵活选择。",
+          "AI_FAQ_INTRO": "套餐差异、订阅导入与设备数量。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版主要区别是什么？",
+          "AI_FAQ_QUESTION_2": "流媒体解锁在哪个套餐中支持？",
+          "AI_FAQ_QUESTION_3": "如何在客户端导入订阅？",
+          "AI_FAQ_QUESTION_4": "同一套餐可以在多台设备上使用吗？",
+          "AI_FAQ_QUESTION_5": "套餐支持按月还是按年付费？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "muguaclash.com",
+    "host": "muguaclash.com"
+  },
+  "file_hashes": {
+    "index.html": "771a1a250c92e5b4a10de3d3ab3b3d3b25e221f0ca5478b7a77e84d63bbffc03",
+    "sitemap.xml": "3f2917d25feb493f230fd82fda4909b533e74a4f189ef2f6e03ef332a9799f4f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "1845482b00214232b4db3e0b3630ff4bf9d9af5640991afd9d70bbea3ced0a40",
+    "robots.txt": "bf5d69b7ccb6d3c43afa61d1ed7665d5870cd0b58e9b67d6a868e9996f3b93c9",
+    "492677e4036729d5c805455d30941956.txt": "ef54aae5dcd8b45443232fad439159fbe4442162559917f0aa3590b40a9d915c"
+  },
+  "revision": "839f36979dca83f679cfb6495dcc393265300bf9107ca7fa4a51a3a5e1aba0a2"
+}
